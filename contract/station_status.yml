@@ -1,0 +1,28 @@
+# Data contract for the Citi Bike GBFS station_status feed.
+# The consumer validates every message against this file (bad ones go to the dead-letter topic).
+# tests/test_contract.py fails CI if the dbt tests or source freshness drift away from it.
+version: 1
+feed: station_status
+discovery_url: https://gbfs.citibikenyc.com/gbfs/gbfs.json
+freshness:
+  field: last_updated
+  warn_after_minutes: 3
+  error_after_minutes: 5      # GBFS: status data should be no more than 5 minutes old
+required:
+  station_id:          {type: string, min_length: 1}
+  num_bikes_available: {type: integer, min: 0, max: 500}
+  num_bikes_disabled:  {type: integer, min: 0, max: 500}
+  num_docks_available: {type: integer, min: 0, max: 500}
+  num_docks_disabled:  {type: integer, min: 0, max: 500}
+  is_installed:        {type: integer, allowed: [0, 1]}
+  is_renting:          {type: integer, allowed: [0, 1]}
+  is_returning:        {type: integer, allowed: [0, 1]}
+  last_reported:       {type: integer, min: 0}
+optional:
+  num_ebikes_available: {type: integer, min: 0, max: 500}
+reconciliation:
+  # capacity should equal bikes + docks, available plus disabled. The public feed does not
+  # always satisfy this, so a breach is measured and warned about, never dropped.
+  rule: capacity = num_bikes_available + num_bikes_disabled + num_docks_available + num_docks_disabled
+  tolerance: 1
+  warn_if_failing_share_above: 0.25

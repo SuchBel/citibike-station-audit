@@ -1,0 +1,418 @@
+[
+{
+"station_id": "66dc292c-0aca-11e7-82f6-3863bb44ef7c",
+"name": "Broadway & W 41 St",
+"lat": 40.75513557,
+"lon": -73.98658032,
+"capacity": 55,
+"region_id": "71"
+},
+{
+"station_id": "06439006-11b6-44f0-8545-c9d39035f32a",
+"name": "Vesey St & Church St",
+"lat": 40.71221958009051,
+"lon": -74.01047229766846,
+"capacity": 78,
+"region_id": "71"
+},
+{
+"station_id": "1986707977001495180",
+"name": "21 St & 20 Ave",
+"lat": 40.78393602019729,
+"lon": -73.91273114065842,
+"capacity": 19,
+"region_id": "71"
+},
+{
+"station_id": "1795146692060860976",
+"name": "Longfellow Ave & Aldus St",
+"lat": 40.82319448542357,
+"lon": -73.88762910982096,
+"capacity": 24,
+"region_id": "71"
+},
+{
+"station_id": "ba33c334-e17d-4478-ae3c-9c2f4dbfbb51",
+"name": "51 Ave & 61 St",
+"lat": 40.73568,
+"lon": -73.90387,
+"capacity": 0,
+"region_id": "71"
+},
+{
+"station_id": "c606bae0-889c-47c3-8202-9463ef147655",
+"name": "Lefferts Ave & Albany Ave",
+"lat": 40.66288,
+"lon": -73.94019,
+"capacity": 24,
+"region_id": "71"
+},
+{
+"station_id": "2250953816197165238",
+"name": "New Lots Ave & Van Sinderen Ave",
+"lat": 40.65923,
+"lon": -73.89915,
+"capacity": 15,
+"region_id": "71"
+},
+{
+"station_id": "2124425439157234232",
+"name": "68 St & 5 Ave",
+"lat": 40.63416,
+"lon": -74.02058,
+"capacity": 14,
+"region_id": "71"
+},
+{
+"station_id": "1861678548643203686",
+"name": "Crotona Pkwy & Bronx Park S",
+"lat": 40.84784,
+"lon": -73.883,
+"capacity": 25,
+"region_id": "71"
+},
+{
+"station_id": "d89dc10f-9be3-45a5-9c3c-06c04c963436",
+"name": "Flushing Ave & Woodward Ave",
+"lat": 40.71246,
+"lon": -73.91873,
+"capacity": 21,
+"region_id": "71"
+},
+{
+"station_id": "1096fc76-794e-4343-8eb0-0dd6c9a48266",
+"name": "E 201 St & Briggs Ave",
+"lat": 40.87207,
+"lon": -73.88459,
+"capacity": 19,
+"region_id": "71"
+},
+{
+"station_id": "66dcbac5-0aca-11e7-82f6-3863bb44ef7c",
+"name": "Lewis Ave & Decatur St",
+"lat": 40.6814598,
+"lon": -73.934903,
+"capacity": 19,
+"region_id": "71"
+},
+{
+"station_id": "2637fed8-1e2a-460b-83eb-3eb32ace0f4e",
+"name": "E 35 St & Madison Ave",
+"lat": 40.74848023448579,
+"lon": -73.98255586624146,
+"capacity": 50,
+"region_id": "71"
+},
+{
+"station_id": "66dbe96d-0aca-11e7-82f6-3863bb44ef7c",
+"name": "W 26 St & 10 Ave",
+"lat": 40.749717753,
+"lon": -74.002950346,
+"capacity": 51,
+"region_id": "71"
+},
+{
+"station_id": "3134c2d4-b090-4eb8-ab44-6f9622098f72",
+"name": "W 148 St & Amsterdam Ave",
+"lat": 40.827075,
+"lon": -73.945909,
+"capacity": 23,
+"region_id": "71"
+},
+{
+"station_id": "66dbe68e-0aca-11e7-82f6-3863bb44ef7c",
+"name": "Greenwich Ave & Charles St",
+"lat": 40.735238,
+"lon": -74.000271,
+"capacity": 57,
+"region_id": "71"
+},
+{
+"station_id": "2233876305608249780",
+"name": "President St & 4 Ave",
+"lat": 40.676660243631495,
+"lon": -73.98327781669718,
+"capacity": 31,
+"region_id": "71"
+},
+{
+"station_id": "62b97c1e-9d06-4c5e-b9c3-d76099e37fe4",
+"name": "Prospect Pl & Vanderbilt Ave",
+"lat": 40.67767534,
+"lon": -73.96902144,
+"capacity": 27,
+"region_id": "71"
+},
+{
+"station_id": "b4b5824b-3c23-44b7-92a3-cec6a54583a0",
+"name": "Morris Ave & E 171 St",
+"lat": 40.83899,
+"lon": -73.9109,
+"capacity": 21,
+"region_id": "71"
+},
+{
+"station_id": "2171904223419888148",
+"name": "E Gun Hill Rd & Tryon Ave",
+"lat": 40.8802,
+"lon": -73.87697,
+"capacity": 21,
+"region_id": "71"
+},
+{
+"station_id": "1dacb0f6-29f5-4d1b-b910-92ffa5b4ca5d",
+"name": "Eastern Pkwy & Franklin Ave (NE Corner)",
+"lat": 40.6707767,
+"lon": -73.9576801,
+"capacity": 42,
+"region_id": "71"
+},
+{
+"station_id": "2235294316208072496",
+"name": "Riverdale Ave & Osborn St",
+"lat": 40.66122,
+"lon": -73.90688,
+"capacity": 16,
+"region_id": "71"
+},
+{
+"station_id": "1929504694747056164",
+"name": "Pier 61 at Chelsea Piers",
+"lat": 40.746872,
+"lon": -74.00821,
+"capacity": 43,
+"region_id": "71"
+},
+{
+"station_id": "191d5d54-de64-4312-99c7-eee141efa4ef",
+"name": "Valentine Ave & E 183 St",
+"lat": 40.856987,
+"lon": -73.898237,
+"capacity": 23,
+"region_id": "71"
+},
+{
+"station_id": "7d5fa1f0-4069-4d5d-b735-5d500597394a",
+"name": "W Broadway & Watts St",
+"lat": 40.72323,
+"lon": -74.00314,
+"capacity": 51,
+"region_id": "71"
+},
+{
+"station_id": "66dbe571-0aca-11e7-82f6-3863bb44ef7c",
+"name": "W 4 St & 7 Ave S",
+"lat": 40.73401143,
+"lon": -74.00293877,
+"capacity": 60,
+"region_id": "71"
+},
+{
+"station_id": "2121032386733337206",
+"name": "37 St & 13 Ave",
+"lat": 40.64166,
+"lon": -73.98505,
+"capacity": 16,
+"region_id": "71"
+},
+{
+"station_id": "63a838a8-9acf-4ba1-91f5-c676f6ef2f7d",
+"name": "Green St & McGuinness Blvd",
+"lat": 40.73396,
+"lon": -73.95204,
+"capacity": 20,
+"region_id": "71"
+},
+{
+"station_id": "2235290248874043146",
+"name": "Linden Blvd & E 91 St",
+"lat": 40.6546,
+"lon": -73.9208,
+"capacity": 12,
+"region_id": "71"
+},
+{
+"station_id": "2171903608969565866",
+"name": "Jerome Ave & E Mosholu Pkwy N",
+"lat": 40.88031,
+"lon": -73.88426,
+"capacity": 20,
+"region_id": "71"
+},
+{
+"station_id": "d265dbc7-ef55-4f5b-8a2b-f2015dc71fb8",
+"name": "Crescent St & 35 Ave",
+"lat": 40.7596276,
+"lon": -73.9321455,
+"capacity": 25,
+"region_id": "71"
+},
+{
+"station_id": "b35ba3c0-d3e8-4b1a-b63b-73a7bb518c9e",
+"name": "Irving Ave & Palmetto St",
+"lat": 40.698,
+"lon": -73.9127,
+"capacity": 20,
+"region_id": "71"
+},
+{
+"station_id": "66dd3d7f-0aca-11e7-82f6-3863bb44ef7c",
+"name": "E 68 St & 3 Ave",
+"lat": 40.76712840349542,
+"lon": -73.96224617958069,
+"capacity": 36,
+"region_id": "71"
+},
+{
+"station_id": "2235289947989388178",
+"name": "Kings Hwy & E 94 St",
+"lat": 40.65831,
+"lon": -73.92037,
+"capacity": 18,
+"region_id": "71"
+},
+{
+"station_id": "c190f78c-77ad-469e-aecc-e2af7bb6d92a",
+"name": "26 Ave & 2 St",
+"lat": 40.77684387,
+"lon": -73.93463418,
+"capacity": 23,
+"region_id": "71"
+},
+{
+"station_id": "6fb81fda-f0b5-4242-90f9-88d0214feb8d",
+"name": "Sedgwick Ave & W Tremont Ave",
+"lat": 40.85304455868985,
+"lon": -73.91830623149872,
+"capacity": 19,
+"region_id": "71"
+},
+{
+"station_id": "7f402242-dc1b-4a48-ba21-58c4fa7216b4",
+"name": "53 Ave & 62 St",
+"lat": 40.73169,
+"lon": -73.90159,
+"capacity": 19,
+"region_id": "71"
+},
+{
+"station_id": "66de2707-0aca-11e7-82f6-3863bb44ef7c",
+"name": "E 65 St & 2 Ave",
+"lat": 40.76471851944339,
+"lon": -73.96222069859505,
+"capacity": 48,
+"region_id": "71"
+},
+{
+"station_id": "2235291403983301624",
+"name": "Willmohr St & Rockaway Pkwy",
+"lat": 40.65764,
+"lon": -73.91669,
+"capacity": 16,
+"region_id": "71"
+},
+{
+"station_id": "66880044-5411-4143-af39-eaa0a0fd0528",
+"name": "Park Ave & E 124 St",
+"lat": 40.8045555,
+"lon": -73.9396861,
+"capacity": 36,
+"region_id": "71"
+},
+{
+"station_id": "2235288652396667648",
+"name": "Clarkson Ave & E 91 St",
+"lat": 40.65809,
+"lon": -73.9247,
+"capacity": 12,
+"region_id": "71"
+},
+{
+"station_id": "f8c242cd-da59-4f0e-afd6-832bbdd7d328",
+"name": "W 211 St & 10 Ave",
+"lat": 40.86709406268147,
+"lon": -73.9172950387001,
+"capacity": 20,
+"region_id": "71"
+},
+{
+"station_id": "66dce8db-0aca-11e7-82f6-3863bb44ef7c",
+"name": "Montrose Ave & Bushwick Ave",
+"lat": 40.70767788,
+"lon": -73.94016171,
+"capacity": 42,
+"region_id": "71"
+},
+{
+"station_id": "96e72113-3681-4d19-88bb-032e76720093",
+"name": "W 35 St & 8 Ave",
+"lat": 40.752762088742045,
+"lon": -73.99280458705107,
+"capacity": 57,
+"region_id": "71"
+},
+{
+"station_id": "1860189650739626488",
+"name": "E 188 St & Hughes Ave",
+"lat": 40.8561,
+"lon": -73.88625,
+"capacity": 21,
+"region_id": "71"
+},
+{
+"station_id": "66dde103-0aca-11e7-82f6-3863bb44ef7c",
+"name": "E 88 St & Park Ave",
+"lat": 40.781410700190015,
+"lon": -73.95595908164978,
+"capacity": 38,
+"region_id": "71"
+},
+{
+"station_id": "1a083890-e22b-4f81-8d98-567784034916",
+"name": "Cedar Ave & W Fordham Rd",
+"lat": 40.86156,
+"lon": -73.91219,
+"capacity": 24,
+"region_id": "71"
+},
+{
+"station_id": "b7d7543b-74ac-4a48-a3c4-412f9ffbc727",
+"name": "Lenox Ave & W 133 St",
+"lat": 40.81296,
+"lon": -73.941878,
+"capacity": 0,
+"region_id": "71"
+},
+{
+"station_id": "66db89a3-0aca-11e7-82f6-3863bb44ef7c",
+"name": "DeKalb Ave & Hudson Ave",
+"lat": 40.689888,
+"lon": -73.981013,
+"capacity": 0,
+"region_id": "71"
+},
+{
+"station_id": "54782566-697b-497e-a503-dc1f39963eb2",
+"name": "38 St & 30 Ave",
+"lat": 40.764174520197685,
+"lon": -73.91583994030952,
+"capacity": 0,
+"region_id": "71"
+},
+{
+"station_id": "9a37d8a1-990b-484c-9603-262dbd1165cc",
+"name": "Bleecker St & Forest Ave",
+"lat": 40.7107,
+"lon": -73.90525,
+"capacity": 0,
+"region_id": "71"
+},
+{
+"station_id": "2111353842893366258",
+"name": "Broadway & 31 St",
+"lat": 40.76194,
+"lon": -73.92513,
+"capacity": 0,
+"region_id": "71"
+}
+]

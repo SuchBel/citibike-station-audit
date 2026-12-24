@@ -1,0 +1,25 @@
+version: 2
+models:
+  - name: stg_station_status
+    description: One row per station per feed update, with empty, full and offline flags.
+    columns:
+      - name: station_id
+        data_tests: [not_null: {config: {where: "observed_at > now() - interval '{{ var('test_window_hours') }} hours'"}}]
+      - name: num_bikes_available
+        data_tests: &range_500
+          - not_null: {config: {where: "observed_at > now() - interval '{{ var('test_window_hours') }} hours'"}}
+          - within_range: {arguments: {min_value: 0, max_value: 500}, config: {where: "observed_at > now() - interval '{{ var('test_window_hours') }} hours'"}}
+      - name: num_bikes_disabled
+        data_tests: *range_500
+      - name: num_docks_available
+        data_tests: *range_500
+      - name: num_docks_disabled
+        data_tests: *range_500
+      - name: num_ebikes_available
+        data_tests:
+          - within_range: {arguments: {min_value: 0, max_value: 500}, config: {where: "observed_at > now() - interval '{{ var('test_window_hours') }} hours'"}}
+  - name: stg_station_information
+    description: Latest name, location, capacity and region of each station.
+    columns:
+      - name: station_id
+        data_tests: [unique, not_null]

@@ -1,0 +1,16 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: station_status
+        description: Events from Kafka, one per station per poll.
+        config:
+          loaded_at_field: feed_updated_at
+          freshness:
+            warn_after: {count: 3, period: minute}
+            error_after: {count: 5, period: minute}
+      - name: station_information
+        description: Station details, loaded daily.
+      - name: dead_letters
+        description: Messages rejected by the data contract.

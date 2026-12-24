@@ -1,0 +1,4 @@
+version: 2
+models:
+  - name: int_station_health
+    description: Each observation with its reconciliation, staleness and sudden-jump flags.

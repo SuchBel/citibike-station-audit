@@ -1,0 +1,22 @@
+name: citibike
+version: "1.0"
+profile: citibike
+model-paths: [models]
+macro-paths: [macros]
+test-paths: [tests]
+
+vars:
+  max_gap_seconds: 180        # a longer silence ends an episode: we do not assume what happened in it
+  late_arrival_minutes: 120   # incremental runs re-read this far back; older late data needs a full refresh
+  reconcile_tolerance: 1
+  jump_bikes: 15              # change in available bikes between two observations that counts as sudden
+  test_window_hours: 24
+
+models:
+  citibike:
+    staging: {+materialized: view}
+    intermediate: {+materialized: view}
+    marts: {+materialized: table}
+
+flags:
+  send_anonymous_usage_stats: false

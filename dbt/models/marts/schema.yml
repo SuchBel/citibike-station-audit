@@ -1,0 +1,31 @@
+version: 2
+models:
+  - name: dim_station
+    description: One row per station, from the latest station information.
+    columns:
+      - name: station_id
+        data_tests: [unique, not_null]
+  - name: fct_station_hour
+    description: Per station and hour, how many polled observations there were and how many were unusable.
+  - name: fct_unusable_episodes
+    description: >
+      One row per unbroken spell in which a station was empty, full, or not renting, returning or installed.
+      Built with gaps-and-islands; a gap in polling longer than max_gap_seconds ends the spell.
+    columns:
+      - name: station_id
+        data_tests: [not_null]
+      - name: episode_start_at
+        description: First observation in which the station was unusable.
+        data_tests: [not_null]
+      - name: duration_seconds
+        description: Measured from polled observations, so spells shorter than the polling interval can be missed.
+      - name: end_reason
+        description: recovered, data_gap or open.
+  - name: mart_worst_stations
+    description: Unusable hours, episode counts and durations per station.
+  - name: mart_unusable_by_region_hour
+    description: Unusable share by region and hour of day in New York time.
+  - name: mart_contract_lens
+    description: Unusable time in episodes of four hours or more, against time in shorter ones.
+  - name: mart_data_quality_hourly
+    description: Hourly counts of snapshots, reconciliation failures, stale timestamps and sudden jumps.

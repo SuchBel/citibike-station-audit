@@ -1,0 +1,9 @@
+confluent-kafka==2.16.2
+dbt-core==1.12.8
+dbt-postgres==1.11.0
+jsonschema==4.26.0
+psycopg[binary]==3.3.11
+PyYAML==6.0.3
+pandas==2.3.3
+streamlit==1.65.0
+pytest==8.4.2
